@@ -4,5 +4,4 @@ Now that you have the software, it's time to run your first program! However, we
 First things first, open an instance of terminal, and navigate into the `finchtutorial-master` directory, which you are welcome to rename. 
 * In case you've forgotten, the bash command to navigate into a directory on your desktop is: `cd ~/Desktop/<foldername>`
 
-
-
+There, type `ls` to list all the files in the directory. There, you should see a file called `testFinch.cpp`.
