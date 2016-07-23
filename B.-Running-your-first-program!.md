@@ -12,5 +12,5 @@ This is because that file is stored in another directory, but don't worry, there
 * The Makefile is a mainstay of programming in C++, and is frequently used to manage builds on large projects that have multiple files in order to make compiling much more efficient. 
 * If this all seems a little obscure right now, fear not and keep reading!
 
-The Makefile essentially allows us to type the simple command `make` into our terminal window, and handles finding all the necessary files for us. It's amazingly powerful, and simplifies your life greatly as a programmer!
+The Makefile essentially allows us to type the simple command `make` into our terminal window, and handles compiling and finding all the necessary files for us. It's amazingly powerful, and simplifies your life greatly as a programmer!
 * Go ahead and try it for yourself! Type `make` into terminal and see the result!
