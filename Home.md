@@ -1,0 +1,1 @@
+Welcome to the Finch Tutorial! This is a public repository for anyone learning to use the Finch robot in conjunction with C++. It was originally written for students at the University of Michigan's MiBYTES computer science camp. 
