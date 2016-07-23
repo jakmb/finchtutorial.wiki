@@ -1,4 +1,8 @@
-Now that you have the software, it's time to run your first program! However, this is going to take a bit more than the normal `g++ <filename> -o <executablename>` that you've been used to! 
+Now that you have the software, it's time to run your first program! However, we're going to learn a new method to compile a program, other than the `g++ <filename> -o <executablename>` that you've been used to! 
 
 # The Makefile
-First things first, open an instance of terminal, and navigate into the `finchtutorial-master`, which you are welcome to rename. 
+First things first, open an instance of terminal, and navigate into the `finchtutorial-master` directory, which you are welcome to rename. 
+* In case you've forgotten, the bash command to navigate into a directory on your desktop is: `cd ~/Desktop/<foldername>`
+
+
+
